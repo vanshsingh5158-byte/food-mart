@@ -1,0 +1,13 @@
+{
+  "name": "food-mart",
+  "version": "1.0.0",
+  "description": "Food Mart – university grocery website with Supabase",
+  "scripts": {
+    "dev": "serve . -l 5500",
+    "start": "serve . -l 5500",
+    "setup": "node scripts/setup-supabase.js"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
